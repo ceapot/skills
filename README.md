@@ -1,24 +1,19 @@
+<div align="center">
+
 # skills
 
-Personal Agent Skills, stored once and shared across coding agents.
+Personal agent skills managed from a single Git source.
 
-## Layout
+This repository contains `SKILL.md` skills shared across coding agents, installed on my machines through Nix into `~/.agents/skills` and `~/.claude/skills`.
 
-- `skills/<name>/SKILL.md` — one skill per directory
-- `docs/skill-anatomy.md` — how skills in this repo are written
-- `scripts/validate.py` — validates skill frontmatter and names
-- `AGENTS.md` — routing and repo invariants
+</div>
 
-## Catalog
+## Skills
 
 | Skill | Purpose |
 |---|---|
-| `herdr` | Control Herdr panes, workspaces, and agents from inside a Herdr pane |
-
-## Compatibility
-
-The canonical location on a machine is `~/.agents/skills/<name>/`, which is read by OpenCode, Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills clients. Claude Code uses `~/.claude/skills/<name>/` symlinks; Hermes can read the shared directory through `skills.external_dirs`.
+| `herdr` | Control Herdr panes, workspaces and agents from inside a Herdr pane |
 
 ## Vendored
 
-- `vendor/oc-pstack/` — MIT OpenCode port of pstack, vendored from `nexxeln/oc-pstack@d7d33b7` to test its workflow before building `ceapot-mode`. See `vendor/oc-pstack/PROVENANCE.md`.
+`vendor/oc-pstack/` is the MIT OpenCode port of pstack, taken from `nexxeln/oc-pstack` at `d7d33b7`. See `vendor/oc-pstack/PROVENANCE.md`.
